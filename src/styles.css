@@ -1,0 +1,18 @@
+body{
+    background: rgb(126, 126, 126);
+}
+.Titulo-fijo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5%;
+    font-size: 25px;
+    }
+
+#excuse { 
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
