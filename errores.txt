@@ -1,0 +1,38 @@
+       body{
+    background: rgb(126, 126, 126);
+}
+.Titulo-fijo {
+    display: flex;
+align-items: center;
+    justify-content: center;
+    margin-top: 5%;
+font-size: 25px;
+    }
+
+#excuse { 
+      display: flex;
+    align-items: center;
+       justify-content: center;
+    font-size: 25px;
+}
+
+ DESCRIPCION DEL ERROR: El codigo css no esta correctamente alineado 
+
+
+let who = [The dog, My grandma, The mailman, My bird];
+let action = [ate, peed, crushed, broke];
+let what = [my homework, my phone, the car];
+let when = [before the class, when I was sleeping, while I was exercising, during my lunch, while I was praying];
+
+function excusasAleatorias() {
+  whorandom = who[Math.floor(Math.random( * who.length)]
+  actionrandom = action[Math.floor(Math.random() * action.length);
+  whatrandom = what[Math.floor(Math.random( * what.length)]
+  whenrandom = when[Math.floor(Math.random( * when.length);
+
+  return `${whorandom} ${actionrandom} ${whatrandom} ${whenrandom}`;
+}
+ 
+window.onload  function() {
+  document.getElementById("excuse).innerHTML = excusasAleatorias();
+};
